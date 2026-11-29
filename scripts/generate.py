@@ -215,7 +215,7 @@ def card(repo: dict, index: int) -> str:
 
 
 # From the public Upwork profile; update by hand when they change.
-TRACK_RECORD = [("2,500+", "hours delivered on Upwork"), ("15", "freelance projects completed"), ("100%", "job success score")]
+TRACK_RECORD = [("2,800+", "hours delivered on Upwork"), ("15", "freelance projects completed"), ("100%", "job success score")]
 
 
 def stats(languages: list[tuple[str, float]]) -> str:

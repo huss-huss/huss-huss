@@ -6,7 +6,6 @@
   <a href="https://www.upwork.com/freelancers/~01f4d5852ff9fdf4b6"><img src="https://img.shields.io/badge/Upwork-Top%20Rated%20Plus-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork Top Rated Plus"/></a>
   <img src="https://img.shields.io/badge/Job%20Success-100%25-2ea44f?style=for-the-badge" alt="100% Job Success"/>
   <img src="https://img.shields.io/badge/Addis%20Ababa-Ethiopia-0f9d58?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Addis Ababa, Ethiopia"/>
-  <img src="https://img.shields.io/badge/Open%20to-Remote%20Roles-36BCF7?style=for-the-badge" alt="Open to remote roles"/>
 </p>
 
 ### 👋 About me
@@ -14,7 +13,7 @@
 - 🧠 I build **backend systems that put LLMs to work in production**: APIs, background job pipelines, data extraction, and the integrations that connect them.
 - 💼 Freelance engineer: **Top Rated Plus on Upwork** with **100% Job Success**.
 - 🎓 BSc in Electrical & Computer Engineering, **Addis Ababa University**.
-- 🌱 Currently working on **FirstFetch** (a private job-intelligence tool I use daily), **llm-gateway** and data platforms with **dbt, Dagster and Terraform on GCP**: production systems that are measurable, testable and cheap to run.
+- 🌱 Currently working on **llm-gateway** and data platforms with **dbt, Dagster and Terraform on GCP**: production systems that are measurable, testable and cheap to run.
 
 ### 🛠️ What I work with
 
@@ -42,7 +41,6 @@
 <p align="center">
   <a href="https://github.com/huss-huss/llm-gateway"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-llm-gateway.svg" width="49%" alt="llm-gateway"/></a>
   <a href="https://github.com/huss-huss/ai-support-automation-system"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-ai-support-automation-system.svg" width="49%" alt="ai-support-automation-system"/></a>
-  <a href="https://github.com/huss-huss/ai-job-intelligence-system"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-ai-job-intelligence-system.svg" width="49%" alt="FirstFetch"/></a>
   <a href="https://github.com/huss-huss/crawlforge"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-crawlforge.svg" width="49%" alt="crawlforge"/></a>
   <a href="https://github.com/huss-huss/jarvis"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-jarvis.svg" width="49%" alt="jarvis"/></a>
   <a href="https://github.com/huss-huss/table-extraction-pro"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-table-extraction-pro.svg" width="49%" alt="table-extraction-pro"/></a>
@@ -54,7 +52,6 @@
 |:-:|---|---|
 | 🛰️ | **[llm-gateway](https://github.com/huss-huss/llm-gateway)** | One OpenAI-compatible API over OpenAI, Anthropic and Ollama: fallback routing, circuit breakers, caching, per-key budgets, tracing, evals |
 | 🤖 | **[ai-support-automation-system](https://github.com/huss-huss/ai-support-automation-system)** | LLM triage → SLA routing → drafted replies; idempotent Celery retries, cost tracking, eval set, Alembic, CI on SQLite + Postgres |
-| 🎯 | **[FirstFetch](https://github.com/huss-huss/ai-job-intelligence-system)** | Private job intelligence I use daily: 14 sources, explainable fit + hire probability, hybrid/US-only detection, budget-capped LLM, Telegram bot, Vercel + Neon |
 | 🕷️ | **[crawlforge](https://github.com/huss-huss/crawlforge)** | Async crawling framework: rate limits, robots.txt, retries, circuit breakers, dead-letter queue, Postgres sink, Prometheus, resume |
 | 🎙️ | **[jarvis](https://github.com/huss-huss/jarvis)** | Local-first agent: tool calling, permission model, SQLite memory, voice pipeline |
 | 📄 | **[table-extraction-pro](https://github.com/huss-huss/table-extraction-pro)** | Table Transformer + Camelot/Tabula fallbacks with a real GriTS implementation and a reproducible benchmark |
@@ -64,19 +61,9 @@
 ### 📊 GitHub at a glance
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/activity.svg" width="100%" alt="Contributions over the last 12 months"/>
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/stats.svg" width="100%" alt="Upwork track record and top languages"/>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/huss-huss/huss-huss/output/snake.svg"/>
-    <img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/snake-light.svg" width="100%" alt="Contribution graph being eaten by a snake"/>
-  </picture>
-</p>
 
 ### 🤝 Let's work together
 
@@ -84,6 +71,6 @@
   <a href="https://www.upwork.com/freelancers/~01f4d5852ff9fdf4b6"><img src="https://img.shields.io/badge/Hire%20me%20on-Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Hire me on Upwork"/></a>
 </p>
 
-<p align="center"><i>Open to backend / AI engineering roles (remote) and freelance projects.</i></p>
+<p align="center"><i>Available for backend, AI and data engineering projects.</i></p>
 
 <img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/footer.svg" width="100%" alt=""/>
