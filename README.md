@@ -46,6 +46,7 @@
   <a href="https://github.com/huss-huss/table-extraction-pro"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-table-extraction-pro.svg" width="49%" alt="table-extraction-pro"/></a>
   <a href="https://github.com/huss-huss/company-data-platform"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-company-data-platform.svg" width="49%" alt="company-data-platform"/></a>
   <a href="https://github.com/huss-huss/gcp-event-pipeline"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-gcp-event-pipeline.svg" width="49%" alt="gcp-event-pipeline"/></a>
+  <a href="https://github.com/huss-huss/fabric-lakehouse-demo"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-fabric-lakehouse-demo.svg" width="49%" alt="fabric-lakehouse-demo"/></a>
 </p>
 
 | | Project | What it shows |

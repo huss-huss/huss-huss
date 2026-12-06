@@ -38,6 +38,7 @@ FEATURED = [
     "table-extraction-pro",
     "company-data-platform",
     "gcp-event-pipeline",
+    "fabric-lakehouse-demo",
 ]
 # Card titles that differ from the repo name.
 DISPLAY = {}
