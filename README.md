@@ -42,6 +42,7 @@
   <a href="https://github.com/huss-huss/llm-gateway"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-llm-gateway.svg" width="49%" alt="llm-gateway"/></a>
   <a href="https://github.com/huss-huss/ai-support-automation-system"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-ai-support-automation-system.svg" width="49%" alt="ai-support-automation-system"/></a>
   <a href="https://github.com/huss-huss/crawlforge"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-crawlforge.svg" width="49%" alt="crawlforge"/></a>
+  <a href="https://github.com/huss-huss/crawlforge-mcp"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-crawlforge-mcp.svg" width="49%" alt="crawlforge-mcp"/></a>
   <a href="https://github.com/huss-huss/jarvis"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-jarvis.svg" width="49%" alt="jarvis"/></a>
   <a href="https://github.com/huss-huss/table-extraction-pro"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-table-extraction-pro.svg" width="49%" alt="table-extraction-pro"/></a>
   <a href="https://github.com/huss-huss/company-data-platform"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-company-data-platform.svg" width="49%" alt="company-data-platform"/></a>
@@ -54,6 +55,7 @@
 | 🛰️ | **[llm-gateway](https://github.com/huss-huss/llm-gateway)** | One OpenAI-compatible API over OpenAI, Anthropic and Ollama: fallback routing, circuit breakers, caching, per-key budgets, tracing, evals |
 | 🤖 | **[ai-support-automation-system](https://github.com/huss-huss/ai-support-automation-system)** | LLM triage → SLA routing → drafted replies; idempotent Celery retries, cost tracking, eval set, Alembic, CI on SQLite + Postgres |
 | 🕷️ | **[crawlforge](https://github.com/huss-huss/crawlforge)** | Async crawling framework: rate limits, robots.txt, retries, circuit breakers, dead-letter queue, Postgres sink, Prometheus, resume |
+| 🔌 | **[crawlforge-mcp](https://github.com/huss-huss/crawlforge-mcp)** | MCP server that lets Claude read and crawl the web safely: typed tools, SSRF and DNS-rebinding protection, robots.txt, hard limits, offline tests |
 | 🎙️ | **[jarvis](https://github.com/huss-huss/jarvis)** | Local-first agent: tool calling, permission model, SQLite memory, voice pipeline |
 | 📄 | **[table-extraction-pro](https://github.com/huss-huss/table-extraction-pro)** | Table Transformer + Camelot/Tabula fallbacks with a real GriTS implementation and a reproducible benchmark |
 | 🧩 | **[company-data-platform](https://github.com/huss-huss/company-data-platform)** | dbt medallion layers on DuckDB, Dagster orchestration, entity resolution with a review queue: holdout F1 0.998 |

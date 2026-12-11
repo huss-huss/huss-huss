@@ -34,6 +34,7 @@ FEATURED = [
     "llm-gateway",
     "ai-support-automation-system",
     "crawlforge",
+    "crawlforge-mcp",
     "jarvis",
     "table-extraction-pro",
     "company-data-platform",
