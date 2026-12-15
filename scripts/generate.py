@@ -38,6 +38,7 @@ FEATURED = [
     "jarvis",
     "table-extraction-pro",
     "company-data-platform",
+    "cdc-lakehouse",
     "gcp-event-pipeline",
     "fabric-lakehouse-demo",
 ]
