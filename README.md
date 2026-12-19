@@ -47,6 +47,7 @@
   <a href="https://github.com/huss-huss/table-extraction-pro"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-table-extraction-pro.svg" width="49%" alt="table-extraction-pro"/></a>
   <a href="https://github.com/huss-huss/company-data-platform"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-company-data-platform.svg" width="49%" alt="company-data-platform"/></a>
   <a href="https://github.com/huss-huss/cdc-lakehouse"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-cdc-lakehouse.svg" width="49%" alt="cdc-lakehouse"/></a>
+  <a href="https://github.com/huss-huss/go-event-ingest"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-go-event-ingest.svg" width="49%" alt="go-event-ingest"/></a>
   <a href="https://github.com/huss-huss/gcp-event-pipeline"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-gcp-event-pipeline.svg" width="49%" alt="gcp-event-pipeline"/></a>
   <a href="https://github.com/huss-huss/fabric-lakehouse-demo"><img src="https://raw.githubusercontent.com/huss-huss/huss-huss/output/card-fabric-lakehouse-demo.svg" width="49%" alt="fabric-lakehouse-demo"/></a>
 </p>
@@ -61,6 +62,7 @@
 | 📄 | **[table-extraction-pro](https://github.com/huss-huss/table-extraction-pro)** | Table Transformer + Camelot/Tabula fallbacks with a real GriTS implementation and a reproducible benchmark |
 | 🧩 | **[company-data-platform](https://github.com/huss-huss/company-data-platform)** | dbt medallion layers on DuckDB, Dagster orchestration, entity resolution with a review queue: holdout F1 0.998 |
 | 🌊 | **[cdc-lakehouse](https://github.com/huss-huss/cdc-lakehouse)** | Streaming CDC: Postgres → Debezium → Kafka → Spark Structured Streaming → Delta bronze/silver/gold, Great Expectations gates + quarantine, Airflow 3, run on Databricks |
+| ⚡ | **[go-event-ingest](https://github.com/huss-huss/go-event-ingest)** | Go ingest API → Redpanda → ClickHouse: per-tenant rate limits + backpressure, at-least-once sink with dedup + DLQ, SLO burn-rate alerts + runbooks, Helm on kind, 100k events/s load test |
 | ☁️ | **[gcp-event-pipeline](https://github.com/huss-huss/gcp-event-pipeline)** | Terraform for GCS → Pub/Sub (retries, DLQ) → Cloud Functions, least-privilege IAM, idempotent processor, tflint + checkov |
 
 ### 📊 GitHub at a glance

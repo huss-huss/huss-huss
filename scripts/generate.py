@@ -39,6 +39,7 @@ FEATURED = [
     "table-extraction-pro",
     "company-data-platform",
     "cdc-lakehouse",
+    "go-event-ingest",
     "gcp-event-pipeline",
     "fabric-lakehouse-demo",
 ]
